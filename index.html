@@ -3,22 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pedro Henrique de Aguiar Moreira — dentist and researcher in restorative dentistry, dental materials and biomaterials.">
-  <title>Pedro Henrique Moreira | Restorative Dentistry</title>
+  <meta name="description" content="Pedro H. Moreira — dentist and researcher in restorative dentistry, dental adhesion and biomaterials.">
+  <title>Pedro H. Moreira | Academic Website</title>
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
   <style>
     :root {
       color-scheme: dark;
-      --background: #1c1c1c;
+      --bg: #1c1c1c;
       --text: #eeeeee;
       --muted: #aaaaaa;
-      --accent: #42b5cf;
+      --accent: #39a5bf;
     }
 
     * { box-sizing: border-box; }
 
     body {
       margin: 0;
-      background: var(--background);
+      background: var(--bg);
       color: var(--text);
       font-family: Arial, Helvetica, sans-serif;
       line-height: 1.8;
@@ -27,14 +31,14 @@
     main {
       max-width: 850px;
       margin: auto;
-      padding: 56px 24px;
+      padding: 48px 24px 32px;
     }
 
     header { text-align: center; }
 
     .avatar {
-      width: 140px;
-      height: 140px;
+      width: 150px;
+      height: 150px;
       display: grid;
       place-items: center;
       margin: 0 auto 24px;
@@ -42,20 +46,20 @@
       border-radius: 50%;
       background: #203038;
       color: var(--accent);
-      font-size: 44px;
+      font-size: 48px;
       font-weight: bold;
     }
 
     h1 {
       margin: 0;
-      font-size: clamp(26px, 5vw, 36px);
+      font-size: clamp(28px, 6vw, 38px);
       line-height: 1.3;
     }
 
     .subtitle {
-      margin: 12px 0 0;
+      margin: 10px 0 0;
       color: var(--accent);
-      font-size: 18px;
+      font-size: 19px;
     }
 
     .divider {
@@ -65,34 +69,64 @@
       background: var(--accent);
     }
 
-    .bio { font-size: 18px; }
+    .bio {
+      font-size: 18px;
+      text-align: left;
+    }
 
-    .affiliations {
+    .name-note {
       color: var(--muted);
       text-align: center;
       font-size: 14px;
+      margin-top: 24px;
     }
+
+    .profiles {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin: 32px 0;
+    }
+
+    .profiles a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      min-width: 62px;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 11px;
+    }
+
+    .profiles i {
+      font-size: 23px;
+    }
+
+    .profiles a:hover { color: var(--accent); }
 
     nav {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
       gap: 12px;
-      margin: 32px 0 48px;
+      margin: 30px 0 46px;
     }
 
     nav a {
       padding: 8px 22px;
       border: 1px solid var(--accent);
       border-radius: 28px;
-      text-decoration: none;
       color: var(--text);
+      text-decoration: none;
+      background: #203038;
       transition: background .2s, color .2s;
     }
 
     nav a:hover {
       background: var(--accent);
-      color: var(--background);
+      color: var(--bg);
     }
 
     a:focus-visible {
@@ -101,37 +135,69 @@
     }
 
     section {
-      padding: 20px 0;
+      padding: 22px 0;
       border-top: 1px solid #383838;
       scroll-margin-top: 24px;
     }
 
     h2 {
+      margin-top: 0;
       color: var(--accent);
-      font-size: 23px;
+      font-size: 24px;
     }
 
     section a { color: var(--accent); }
 
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tags span {
+      border: 1px solid #454545;
+      border-radius: 20px;
+      padding: 5px 14px;
+      font-size: 14px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 9px 20px;
+      border: 1px solid var(--accent);
+      border-radius: 25px;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background: var(--accent);
+      color: var(--bg);
+    }
+
     footer {
-      margin-top: 40px;
+      margin-top: 36px;
       color: var(--muted);
       text-align: center;
       font-size: 13px;
     }
 
     @media (max-width: 520px) {
-      main { padding-top: 36px; }
+      main { padding-top: 32px; }
       .bio { font-size: 16px; }
+      .subtitle { font-size: 16px; }
+      .profiles { gap: 16px 10px; }
       nav a { padding: 8px 16px; }
+      .avatar { width: 125px; height: 125px; }
     }
   </style>
 </head>
+
 <body>
   <main>
     <header>
       <div class="avatar" aria-hidden="true">PH</div>
-      <h1>Pedro Henrique de Aguiar Moreira</h1>
+      <h1>Pedro H. Moreira</h1>
       <p class="subtitle">
         Dentist &amp; PhD Candidate in Restorative Dentistry
       </p>
@@ -142,66 +208,129 @@
     <div class="bio">
       <p>
         I am a PhD candidate in Restorative Dentistry at
-        Ponta Grossa State University (UEPG), Brazil, and a visiting
-        doctoral researcher at the University of Bern, Switzerland,
-        supported by the CAPES International Sandwich Doctoral
-        Program (PDSE).
+        Ponta Grossa State University (UEPG), Brazil, and a
+        visiting doctoral researcher at the University of Bern,
+        Switzerland, supported by the CAPES International
+        Sandwich Doctoral Program (PDSE).
       </p>
       <p>
         My research focuses on dental adhesion, dental materials
-        and biomaterials, with particular interests in adhesive
-        interfaces, universal adhesives, and bonding to
+        and biomaterials. I investigate strategies to improve
+        the durability of resin–tooth bonding, with particular
+        interests in universal adhesives, silver diamine fluoride,
+        collagen cross-linking agents, and bonding to
         caries-affected and eroded dental tissues.
       </p>
     </div>
 
-    <p class="affiliations">
-      Ponta Grossa State University · University of Bern
+    <p class="name-note">
+      Full name: Pedro Henrique de Aguiar Moreira
     </p>
+
+    <div class="profiles" aria-label="Academic and professional profiles">
+      <a href="mailto:opedrohenrique@yahoo.com" title="Email">
+        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+        <span>Email</span>
+      </a>
+
+      <a href="https://orcid.org/0000-0002-6228-2467"
+         target="_blank" rel="noopener noreferrer" title="ORCID">
+        <i class="fa-brands fa-orcid" aria-hidden="true"></i>
+        <span>ORCID</span>
+      </a>
+
+      <a href="https://scholar.google.com/citations?user=5IWLJP4AAAAJ&amp;hl=en"
+         target="_blank" rel="noopener noreferrer" title="Google Scholar">
+        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+        <span>Scholar</span>
+      </a>
+
+      <a href="https://www.researchgate.net/profile/Pedro-H-Moreira"
+         target="_blank" rel="noopener noreferrer" title="ResearchGate">
+        <i class="fa-brands fa-researchgate" aria-hidden="true"></i>
+        <span>ResearchGate</span>
+      </a>
+
+      <a href="https://www.webofscience.com/wos/author/record/AGY-7686-2022"
+         target="_blank" rel="noopener noreferrer" title="Web of Science">
+        <i class="fa-solid fa-microscope" aria-hidden="true"></i>
+        <span>Web of Science</span>
+      </a>
+
+      <a href="https://www.linkedin.com/in/pedro-h-moreira-46919b263/"
+         target="_blank" rel="noopener noreferrer" title="LinkedIn">
+        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+        <span>LinkedIn</span>
+      </a>
+
+      <a href="https://busca-cv-lattes.cnpq.br/curriculo/3339300169607110"
+         target="_blank" rel="noopener noreferrer" title="Lattes CV">
+        <i class="fa-solid fa-address-card" aria-hidden="true"></i>
+        <span>Lattes</span>
+      </a>
+
+      <a href="https://github.com/eupedromoreira"
+         target="_blank" rel="noopener noreferrer" title="GitHub">
+        <i class="fa-brands fa-github" aria-hidden="true"></i>
+        <span>GitHub</span>
+      </a>
+
+      <a href="Pedro_Moreira_CV.pdf" download title="Download CV">
+        <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+        <span>Download CV</span>
+      </a>
+    </div>
 
     <div class="divider"></div>
 
     <nav aria-label="Main navigation">
+      <a href="#publications">Publications</a>
       <a href="#research">Research</a>
-      <a href="#background">Background</a>
-      <a href="https://github.com/eupedromoreira">GitHub</a>
+      <a href="Pedro_Moreira_CV.pdf" download>Download CV</a>
+      <a href="#contact">Contact</a>
     </nav>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <p>
+        Explore my publications and citation records on
+        <a href="https://scholar.google.com/citations?user=5IWLJP4AAAAJ&amp;hl=en"
+           target="_blank" rel="noopener noreferrer">Google Scholar</a>,
+        <a href="https://orcid.org/0000-0002-6228-2467"
+           target="_blank" rel="noopener noreferrer">ORCID</a>
+        and
+        <a href="https://www.webofscience.com/wos/author/record/AGY-7686-2022"
+           target="_blank" rel="noopener noreferrer">Web of Science</a>.
+      </p>
+    </section>
 
     <section id="research">
       <h2>Research interests</h2>
-      <p>
-        Dental adhesion · Dental materials · Biomaterials ·
-        Restorative dentistry
-      </p>
-      <p>
-        My research explores strategies to improve the durability
-        of resin–tooth bonding, including silver diamine fluoride,
-        collagen cross-linking agents and adhesive protocols.
-      </p>
+      <div class="tags">
+        <span>Dental adhesion</span>
+        <span>Dental materials</span>
+        <span>Biomaterials</span>
+        <span>Restorative dentistry</span>
+        <span>Universal adhesives</span>
+        <span>Silver diamine fluoride</span>
+        <span>Collagen cross-linking</span>
+        <span>Dental erosion</span>
+      </div>
     </section>
 
-    <section id="background">
-      <h2>Academic background</h2>
+    <section id="contact">
+      <h2>Contact</h2>
       <p>
-        <strong>PhD candidate in Restorative Dentistry</strong><br>
-        Ponta Grossa State University, Brazil
+        For research collaborations and academic inquiries:
       </p>
-      <p>
-        <strong>Visiting doctoral researcher</strong><br>
-        University of Bern, Switzerland
-      </p>
-      <p>
-        <strong>MSc in Integrated Dentistry</strong><br>
-        CEUMA University, Brazil
-      </p>
-      <p>
-        <strong>Degree in Dentistry</strong><br>
-        CEUMA University, Brazil
-      </p>
+      <a class="button" href="mailto:opedrohenrique@yahoo.com">
+        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+        opedrohenrique@yahoo.com
+      </a>
     </section>
 
     <footer>
-      Pedro Henrique de Aguiar Moreira
+      Pedro H. Moreira · Restorative Dentistry
     </footer>
   </main>
 </body>
