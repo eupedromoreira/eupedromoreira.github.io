@@ -52,13 +52,14 @@
 
     .toolbar {
       position: absolute;
-  top: 16px;
-  right: 16px;
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  gap: 10px;
-  z-index: 10;
+      top: 16px;
+      right: 16px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 10px;
+      margin: 0;
+      z-index: 10;
     }
 
     button {
@@ -82,6 +83,7 @@
 
     header {
       text-align: center;
+      padding-top: 70px;
     }
 
     .avatar {
@@ -384,11 +386,14 @@
          data-en="Publications" data-pt="Publicações">
         Publications
       </a>
+
       <a href="#research"
          data-en="Research" data-pt="Pesquisa">
         Research
       </a>
+
       <a href="#cv">CV</a>
+
       <a href="#contact"
          data-en="Contact" data-pt="Contato">
         Contact
@@ -434,24 +439,31 @@
         <span data-en="Dental adhesion" data-pt="Adesão">
           Dental adhesion
         </span>
+
         <span data-en="Dental materials" data-pt="Materiais odontológicos">
           Dental materials
         </span>
+
         <span data-en="Biomaterials" data-pt="Biomateriais">
           Biomaterials
         </span>
+
         <span data-en="Restorative dentistry" data-pt="Dentística restauradora">
           Restorative dentistry
         </span>
+
         <span data-en="Universal adhesives" data-pt="Adesivos universais">
           Universal adhesives
         </span>
+
         <span data-en="Silver diamine fluoride" data-pt="Diamino fluoreto de prata">
           Silver diamine fluoride
         </span>
+
         <span data-en="Collagen cross-linking" data-pt="Reticulação do colágeno">
           Collagen cross-linking
         </span>
+
         <span data-en="Dental erosion" data-pt="Erosão dentária">
           Dental erosion
         </span>
@@ -474,14 +486,18 @@
            href="Pedro_Moreira_CV.pdf"
            target="_blank" rel="noopener noreferrer">
           <i class="fa-regular fa-eye" aria-hidden="true"></i>
-          <span data-en="View CV" data-pt="Visualizar CV">View CV</span>
+          <span data-en="View CV" data-pt="Visualizar CV">
+            View CV
+          </span>
         </a>
 
         <a class="button"
            href="Pedro_Moreira_CV.pdf"
            download="Pedro_Moreira_CV.pdf">
           <i class="fa-solid fa-download" aria-hidden="true"></i>
-          <span data-en="Download CV" data-pt="Baixar CV">Download CV</span>
+          <span data-en="Download CV" data-pt="Baixar CV">
+            Download CV
+          </span>
         </a>
       </div>
     </section>
@@ -533,11 +549,13 @@
     }
 
     let language = readPreference("pedro-language");
+
     if (language !== "pt" && language !== "en") {
       language = "en";
     }
 
     let theme = readPreference("pedro-theme");
+
     if (theme !== "dark" && theme !== "light") {
       theme = window.matchMedia("(prefers-color-scheme: dark)").matches
         ? "dark"
@@ -571,7 +589,9 @@
 
       languageButton.setAttribute(
         "aria-label",
-        language === "en" ? "Switch to Portuguese" : "Mudar para inglês"
+        language === "en"
+          ? "Switch to Portuguese"
+          : "Mudar para inglês"
       );
 
       document.title = language === "pt"
