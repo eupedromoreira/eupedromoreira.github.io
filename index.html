@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description"
-    content="Pedro H. Moreira — dentist and researcher in restorative dentistry, dental adhesion and biomaterials.">
+    content="Pedro H. Moreira — Restorative Dentistry, Dental Adhesion and Biomaterials.">
 
   <title>Pedro H. Moreira | Academic Website</title>
 
@@ -13,11 +13,23 @@
 
   <style>
     :root {
+      color-scheme: light;
+      --bg: #f7f5ef;
+      --surface: #eeeee5;
+      --text: #263b34;
+      --muted: #636e65;
+      --accent: #326b55;
+      --border: #d6dcd2;
+    }
+
+    html[data-theme="dark"] {
       color-scheme: dark;
-      --bg: #1c1c1c;
-      --text: #eeeeee;
-      --muted: #aaaaaa;
-      --accent: #39a5bf;
+      --bg: #17221e;
+      --surface: #21332b;
+      --text: #f0eee5;
+      --muted: #b5bfb4;
+      --accent: #a4c7a5;
+      --border: #3b4d42;
     }
 
     * {
@@ -33,9 +45,36 @@
     }
 
     main {
-      max-width: 850px;
+      max-width: 860px;
       margin: auto;
-      padding: 48px 24px 32px;
+      padding: 24px 24px 36px;
+    }
+
+    .toolbar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 34px;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .control {
+      min-height: 42px;
+      padding: 6px 14px;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      font-size: 13px;
+    }
+
+    .control:hover {
+      border-color: var(--accent);
     }
 
     header {
@@ -43,39 +82,41 @@
     }
 
     .avatar {
-      width: 150px;
-      height: 150px;
+      width: 160px;
+      height: 160px;
       display: block;
       margin: 0 auto 24px;
+      padding: 4px;
       border: 2px solid var(--accent);
       border-radius: 50%;
       object-fit: cover;
       object-position: center;
-      background: #203038;
+      background: var(--surface);
     }
 
     h1 {
       margin: 0;
-      font-size: clamp(28px, 6vw, 38px);
+      font-size: clamp(30px, 6vw, 42px);
       line-height: 1.3;
+      letter-spacing: -1px;
     }
 
     .subtitle {
-      margin: 10px 0 0;
+      margin: 12px 0 0;
       color: var(--accent);
-      font-size: 19px;
+      font-size: 18px;
     }
 
     .divider {
-      width: 60px;
-      height: 2px;
+      width: 54px;
+      height: 3px;
       margin: 32px auto;
       background: var(--accent);
+      border-radius: 4px;
     }
 
     .bio {
       font-size: 18px;
-      text-align: left;
     }
 
     .name-note {
@@ -89,7 +130,7 @@
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 18px;
+      gap: 20px;
       margin: 32px 0;
     }
 
@@ -97,8 +138,8 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 5px;
-      min-width: 62px;
+      gap: 6px;
+      min-width: 60px;
       color: var(--muted);
       text-decoration: none;
       font-size: 11px;
@@ -120,29 +161,33 @@
       margin: 30px 0 46px;
     }
 
-    nav a {
-      padding: 8px 22px;
+    nav a,
+    .button {
+      display: inline-block;
+      padding: 9px 21px;
       border: 1px solid var(--accent);
-      border-radius: 28px;
-      color: var(--text);
+      border-radius: 12px;
+      color: var(--accent);
       text-decoration: none;
-      background: #203038;
-      transition: background .2s, color .2s;
+      background: var(--surface);
+      overflow-wrap: anywhere;
     }
 
-    nav a:hover {
+    nav a:hover,
+    .button:hover {
       background: var(--accent);
       color: var(--bg);
     }
 
-    a:focus-visible {
+    a:focus-visible,
+    button:focus-visible {
       outline: 3px solid var(--accent);
       outline-offset: 5px;
     }
 
     section {
-      padding: 22px 0;
-      border-top: 1px solid #383838;
+      padding: 26px 0;
+      border-top: 1px solid var(--border);
       scroll-margin-top: 24px;
     }
 
@@ -163,25 +208,11 @@
     }
 
     .tags span {
-      border: 1px solid #454545;
-      border-radius: 20px;
-      padding: 5px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 13px;
       font-size: 14px;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 9px 20px;
-      border: 1px solid var(--accent);
-      border-radius: 25px;
-      color: var(--text);
-      text-decoration: none;
-      overflow-wrap: anywhere;
-    }
-
-    .button:hover {
-      background: var(--accent);
-      color: var(--bg);
     }
 
     .cv-buttons {
@@ -199,7 +230,7 @@
 
     @media (max-width: 520px) {
       main {
-        padding-top: 32px;
+        padding: 20px 20px 30px;
       }
 
       .bio {
@@ -211,7 +242,7 @@
       }
 
       .profiles {
-        gap: 16px 10px;
+        gap: 18px 10px;
       }
 
       nav a {
@@ -219,8 +250,8 @@
       }
 
       .avatar {
-        width: 125px;
-        height: 125px;
+        width: 140px;
+        height: 140px;
       }
     }
   </style>
@@ -228,33 +259,51 @@
 
 <body>
   <main>
+    <div class="toolbar" aria-label="Preferences">
+      <button class="control" id="language-toggle" type="button">
+        Português
+      </button>
+
+      <button class="control" id="theme-toggle" type="button">
+        <i id="theme-icon" class="fa-solid fa-moon"
+           aria-hidden="true"></i>
+        <span id="theme-label">Dark mode</span>
+      </button>
+    </div>
+
     <header>
       <img
         class="avatar"
         src="profile.jpeg"
-        alt="Portrait of Pedro H. Moreira"
-        width="150"
-        height="150">
+        alt="Pedro H. Moreira"
+        width="160"
+        height="160">
 
       <h1>Pedro H. Moreira</h1>
 
-      <p class="subtitle">
-        Dentist &amp; PhD Candidate in Restorative Dentistry
+      <p class="subtitle"
+         data-en="Dentist &amp; PhD Student in Restorative Dentistry"
+         data-pt="Cirurgião-dentista e Doutorando em Dentística Restauradora">
+        Dentist &amp; PhD Student in Restorative Dentistry
       </p>
     </header>
 
     <div class="divider"></div>
 
     <div class="bio">
-      <p>
-        I am a PhD student in Restorative Dentistry at
-        Ponta Grossa State University (UEPG), Brazil, and a
-        visiting doctoral researcher at the University of Bern,
+      <p
+        data-en="I am a PhD student in Restorative Dentistry at Ponta Grossa State University (UEPG), Brazil, and a visiting doctoral researcher at the University of Bern, Switzerland, supported by the CAPES International Sandwich Doctoral Program (PDSE)."
+        data-pt="Sou doutorando em Dentística Restauradora pela Universidade Estadual de Ponta Grossa (UEPG), Brasil, e pesquisador visitante de doutorado na Universidade de Berna, Suíça, com apoio do Programa de Doutorado Sanduíche no Exterior (PDSE) da CAPES.">
+        I am a PhD student in Restorative Dentistry at Ponta
+        Grossa State University (UEPG), Brazil, and a visiting
+        doctoral researcher at the University of Bern,
         Switzerland, supported by the CAPES International
         Sandwich Doctoral Program (PDSE).
       </p>
 
-      <p>
+      <p
+        data-en="My research focuses on dental adhesion, dental materials and biomaterials. I investigate strategies to improve the durability of resin–tooth bonding, with particular interests in universal adhesives, silver diamine fluoride, collagen cross-linking agents, and bonding to caries-affected and eroded dental tissues."
+        data-pt="Minha pesquisa concentra-se em adesão, materiais odontológicos e biomateriais. Investigo estratégias para melhorar a durabilidade da união entre resina e estrutura dentária, com interesse em adesivos universais, diamino fluoreto de prata, agentes reticuladores de colágeno e adesão a tecidos dentários afetados por cárie e erosão.">
         My research focuses on dental adhesion, dental materials
         and biomaterials. I investigate strategies to improve
         the durability of resin–tooth bonding, with particular
@@ -264,180 +313,290 @@
       </p>
     </div>
 
-    <p class="name-note">
+    <p class="name-note"
+       data-en="Full name: Pedro Henrique de Aguiar Moreira"
+       data-pt="Nome completo: Pedro Henrique de Aguiar Moreira">
       Full name: Pedro Henrique de Aguiar Moreira
     </p>
 
-    <div class="profiles"
-         aria-label="Academic and professional profiles">
-
-      <a href="mailto:opedrohenrique@yahoo.com"
-         title="Email">
-        <i class="fa-regular fa-envelope"
-           aria-hidden="true"></i>
-        <span>Email</span>
+    <div class="profiles" aria-label="Profiles">
+      <a href="mailto:opedrohenrique@yahoo.com">
+        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+        <span data-en="Email" data-pt="E-mail">Email</span>
       </a>
 
       <a href="https://orcid.org/0000-0002-6228-2467"
-         target="_blank"
-         rel="noopener noreferrer"
-         title="ORCID">
-        <i class="fa-brands fa-orcid"
-           aria-hidden="true"></i>
+         target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-orcid" aria-hidden="true"></i>
         <span>ORCID</span>
       </a>
 
-      <a href="https://scholar.google.com/citations?user=5IWLJP4AAAAJ&amp;hl=en"
-         target="_blank"
-         rel="noopener noreferrer"
-         title="Google Scholar">
-        <i class="fa-solid fa-graduation-cap"
-           aria-hidden="true"></i>
-        <span>Scholar</span>
+      <a href="https://scholar.google.com/citations?user=5IWLJP4AAAAJ"
+         target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+        <span>Google Scholar</span>
       </a>
 
       <a href="https://www.researchgate.net/profile/Pedro-H-Moreira"
-         target="_blank"
-         rel="noopener noreferrer"
-         title="ResearchGate">
-        <i class="fa-brands fa-researchgate"
-           aria-hidden="true"></i>
+         target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-researchgate" aria-hidden="true"></i>
         <span>ResearchGate</span>
       </a>
 
       <a href="https://www.webofscience.com/wos/author/record/AGY-7686-2022"
-         target="_blank"
-         rel="noopener noreferrer"
-         title="Web of Science">
-        <i class="fa-solid fa-microscope"
-           aria-hidden="true"></i>
+         target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-microscope" aria-hidden="true"></i>
         <span>Web of Science</span>
       </a>
 
       <a href="https://www.linkedin.com/in/pedro-h-moreira-46919b263/"
-         target="_blank"
-         rel="noopener noreferrer"
-         title="LinkedIn">
-        <i class="fa-brands fa-linkedin"
-           aria-hidden="true"></i>
+         target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
         <span>LinkedIn</span>
       </a>
 
       <a href="https://busca-cv-lattes.cnpq.br/curriculo/3339300169607110"
-         target="_blank"
-         rel="noopener noreferrer"
-         title="Lattes CV">
-        <i class="fa-solid fa-address-card"
-           aria-hidden="true"></i>
+         target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-address-card" aria-hidden="true"></i>
         <span>Lattes</span>
       </a>
 
       <a href="https://github.com/eupedromoreira"
-         target="_blank"
-         rel="noopener noreferrer"
-         title="GitHub">
-        <i class="fa-brands fa-github"
-           aria-hidden="true"></i>
+         target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-github" aria-hidden="true"></i>
         <span>GitHub</span>
       </a>
 
       <a href="Pedro_Moreira_CV.pdf"
-         target="_blank"
-         rel="noopener noreferrer"
-         title="View CV">
-        <i class="fa-regular fa-file-pdf"
-           aria-hidden="true"></i>
-        <span>View CV</span>
+         target="_blank" rel="noopener noreferrer">
+        <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+        <span data-en="View CV" data-pt="Visualizar CV">View CV</span>
       </a>
     </div>
 
     <div class="divider"></div>
 
-    <nav aria-label="Main navigation">
-      <a href="#publications">Publications</a>
-      <a href="#research">Research</a>
+    <nav aria-label="Navigation">
+      <a href="#publications"
+         data-en="Publications" data-pt="Publicações">
+        Publications
+      </a>
+      <a href="#research"
+         data-en="Research" data-pt="Pesquisa">
+        Research
+      </a>
       <a href="#cv">CV</a>
-      <a href="#contact">Contact</a>
+      <a href="#contact"
+         data-en="Contact" data-pt="Contato">
+        Contact
+      </a>
     </nav>
 
     <section id="publications">
-      <h2>Publications</h2>
+      <h2 data-en="Publications" data-pt="Publicações">
+        Publications
+      </h2>
+
+      <p
+        data-en="Explore my publications and citation records through the platforms below."
+        data-pt="Acesse minhas publicações e registros de citações nas plataformas abaixo.">
+        Explore my publications and citation records through
+        the platforms below.
+      </p>
 
       <p>
-        Explore my publications and citation records on
-        <a href="https://scholar.google.com/citations?user=5IWLJP4AAAAJ&amp;hl=en"
-           target="_blank"
-           rel="noopener noreferrer">Google Scholar</a>,
+        <a href="https://scholar.google.com/citations?user=5IWLJP4AAAAJ"
+           target="_blank" rel="noopener noreferrer">
+          Google Scholar
+        </a>
+        ·
         <a href="https://orcid.org/0000-0002-6228-2467"
-           target="_blank"
-           rel="noopener noreferrer">ORCID</a>
-        and
+           target="_blank" rel="noopener noreferrer">
+          ORCID
+        </a>
+        ·
         <a href="https://www.webofscience.com/wos/author/record/AGY-7686-2022"
-           target="_blank"
-           rel="noopener noreferrer">Web of Science</a>.
+           target="_blank" rel="noopener noreferrer">
+          Web of Science
+        </a>
       </p>
     </section>
 
     <section id="research">
-      <h2>Research interests</h2>
+      <h2 data-en="Research interests" data-pt="Áreas de interesse">
+        Research interests
+      </h2>
 
       <div class="tags">
-        <span>Dental adhesion</span>
-        <span>Dental materials</span>
-        <span>Biomaterials</span>
-        <span>Restorative dentistry</span>
-        <span>Universal adhesives</span>
-        <span>Silver diamine fluoride</span>
-        <span>Collagen cross-linking</span>
-        <span>Dental erosion</span>
+        <span data-en="Dental adhesion" data-pt="Adesão">
+          Dental adhesion
+        </span>
+        <span data-en="Dental materials" data-pt="Materiais odontológicos">
+          Dental materials
+        </span>
+        <span data-en="Biomaterials" data-pt="Biomateriais">
+          Biomaterials
+        </span>
+        <span data-en="Restorative dentistry" data-pt="Dentística restauradora">
+          Restorative dentistry
+        </span>
+        <span data-en="Universal adhesives" data-pt="Adesivos universais">
+          Universal adhesives
+        </span>
+        <span data-en="Silver diamine fluoride" data-pt="Diamino fluoreto de prata">
+          Silver diamine fluoride
+        </span>
+        <span data-en="Collagen cross-linking" data-pt="Reticulação do colágeno">
+          Collagen cross-linking
+        </span>
+        <span data-en="Dental erosion" data-pt="Erosão dentária">
+          Dental erosion
+        </span>
       </div>
     </section>
 
     <section id="cv">
-      <h2>Curriculum vitae</h2>
+      <h2 data-en="Curriculum vitae" data-pt="Currículo">
+        Curriculum vitae
+      </h2>
 
-      <p>
+      <p
+        data-en="View my CV online or download a PDF copy."
+        data-pt="Visualize meu currículo ou baixe uma cópia em PDF.">
         View my CV online or download a PDF copy.
       </p>
 
       <div class="cv-buttons">
         <a class="button"
            href="Pedro_Moreira_CV.pdf"
-           target="_blank"
-           rel="noopener noreferrer">
-          <i class="fa-regular fa-eye"
-             aria-hidden="true"></i>
-          View CV
+           target="_blank" rel="noopener noreferrer">
+          <i class="fa-regular fa-eye" aria-hidden="true"></i>
+          <span data-en="View CV" data-pt="Visualizar CV">View CV</span>
         </a>
 
         <a class="button"
            href="Pedro_Moreira_CV.pdf"
            download="Pedro_Moreira_CV.pdf">
-          <i class="fa-solid fa-download"
-             aria-hidden="true"></i>
-          Download CV
+          <i class="fa-solid fa-download" aria-hidden="true"></i>
+          <span data-en="Download CV" data-pt="Baixar CV">Download CV</span>
         </a>
       </div>
     </section>
 
     <section id="contact">
-      <h2>Contact</h2>
+      <h2 data-en="Contact" data-pt="Contato">Contact</h2>
 
-      <p>
+      <p
+        data-en="For research collaborations and academic inquiries:"
+        data-pt="Para colaborações em pesquisa e assuntos acadêmicos:">
         For research collaborations and academic inquiries:
       </p>
 
-      <a class="button"
-         href="mailto:opedrohenrique@yahoo.com">
-        <i class="fa-regular fa-envelope"
-           aria-hidden="true"></i>
+      <a class="button" href="mailto:opedrohenrique@yahoo.com">
+        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
         opedrohenrique@yahoo.com
       </a>
     </section>
 
     <footer>
-      Pedro H. Moreira · Restorative Dentistry
+      Pedro H. Moreira ·
+      <span data-en="Restorative Dentistry" data-pt="Dentística Restauradora">
+        Restorative Dentistry
+      </span>
     </footer>
   </main>
+
+  <script>
+    const root = document.documentElement;
+    const languageButton = document.getElementById("language-toggle");
+    const themeButton = document.getElementById("theme-toggle");
+    const themeLabel = document.getElementById("theme-label");
+    const themeIcon = document.getElementById("theme-icon");
+
+    function readPreference(key) {
+      try {
+        return localStorage.getItem(key);
+      } catch {
+        return null;
+      }
+    }
+
+    function savePreference(key, value) {
+      try {
+        localStorage.setItem(key, value);
+      } catch {
+        // Preferences still work when storage is unavailable.
+      }
+    }
+
+    let language = readPreference("pedro-language");
+    if (language !== "pt" && language !== "en") {
+      language = "en";
+    }
+
+    let theme = readPreference("pedro-theme");
+    if (theme !== "dark" && theme !== "light") {
+      theme = window.matchMedia("(prefers-color-scheme: dark)").matches
+        ? "dark"
+        : "light";
+    }
+
+    function updateThemeButton() {
+      const isDark = theme === "dark";
+
+      themeIcon.className = isDark
+        ? "fa-solid fa-sun"
+        : "fa-solid fa-moon";
+
+      themeLabel.textContent = language === "pt"
+        ? (isDark ? "Modo claro" : "Modo escuro")
+        : (isDark ? "Light mode" : "Dark mode");
+
+      themeButton.setAttribute("aria-label", themeLabel.textContent);
+    }
+
+    function applyLanguage() {
+      root.lang = language === "pt" ? "pt-BR" : "en";
+
+      document.querySelectorAll("[data-en][data-pt]").forEach(element => {
+        element.textContent = element.getAttribute("data-" + language);
+      });
+
+      languageButton.textContent = language === "en"
+        ? "Português"
+        : "English";
+
+      languageButton.setAttribute(
+        "aria-label",
+        language === "en" ? "Switch to Portuguese" : "Mudar para inglês"
+      );
+
+      document.title = language === "pt"
+        ? "Pedro H. Moreira | Site Acadêmico"
+        : "Pedro H. Moreira | Academic Website";
+
+      updateThemeButton();
+    }
+
+    function applyTheme() {
+      root.dataset.theme = theme;
+      updateThemeButton();
+    }
+
+    languageButton.addEventListener("click", () => {
+      language = language === "en" ? "pt" : "en";
+      savePreference("pedro-language", language);
+      applyLanguage();
+    });
+
+    themeButton.addEventListener("click", () => {
+      theme = theme === "dark" ? "light" : "dark";
+      savePreference("pedro-theme", theme);
+      applyTheme();
+    });
+
+    applyLanguage();
+    applyTheme();
+  </script>
 </body>
 </html>
