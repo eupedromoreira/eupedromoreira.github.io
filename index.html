@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pedro H. Moreira — dentist and researcher in restorative dentistry, dental adhesion and biomaterials.">
+  <meta name="description"
+    content="Pedro H. Moreira — dentist and researcher in restorative dentistry, dental adhesion and biomaterials.">
+
   <title>Pedro H. Moreira | Academic Website</title>
 
   <link rel="stylesheet"
@@ -18,7 +20,9 @@
       --accent: #39a5bf;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
@@ -34,20 +38,20 @@
       padding: 48px 24px 32px;
     }
 
-    header { text-align: center; }
+    header {
+      text-align: center;
+    }
 
     .avatar {
       width: 150px;
       height: 150px;
-      display: grid;
-      place-items: center;
+      display: block;
       margin: 0 auto 24px;
       border: 2px solid var(--accent);
       border-radius: 50%;
+      object-fit: cover;
+      object-position: center;
       background: #203038;
-      color: var(--accent);
-      font-size: 48px;
-      font-weight: bold;
     }
 
     h1 {
@@ -104,7 +108,9 @@
       font-size: 23px;
     }
 
-    .profiles a:hover { color: var(--accent); }
+    .profiles a:hover {
+      color: var(--accent);
+    }
 
     nav {
       display: flex;
@@ -146,7 +152,9 @@
       font-size: 24px;
     }
 
-    section a { color: var(--accent); }
+    section a {
+      color: var(--accent);
+    }
 
     .tags {
       display: flex;
@@ -168,11 +176,18 @@
       border-radius: 25px;
       color: var(--text);
       text-decoration: none;
+      overflow-wrap: anywhere;
     }
 
     .button:hover {
       background: var(--accent);
       color: var(--bg);
+    }
+
+    .cv-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
     }
 
     footer {
@@ -183,12 +198,30 @@
     }
 
     @media (max-width: 520px) {
-      main { padding-top: 32px; }
-      .bio { font-size: 16px; }
-      .subtitle { font-size: 16px; }
-      .profiles { gap: 16px 10px; }
-      nav a { padding: 8px 16px; }
-      .avatar { width: 125px; height: 125px; }
+      main {
+        padding-top: 32px;
+      }
+
+      .bio {
+        font-size: 16px;
+      }
+
+      .subtitle {
+        font-size: 16px;
+      }
+
+      .profiles {
+        gap: 16px 10px;
+      }
+
+      nav a {
+        padding: 8px 16px;
+      }
+
+      .avatar {
+        width: 125px;
+        height: 125px;
+      }
     }
   </style>
 </head>
@@ -196,8 +229,15 @@
 <body>
   <main>
     <header>
-      <div class="avatar" aria-hidden="true">PH</div>
+      <img
+        class="avatar"
+        src="profile.jpg"
+        alt="Portrait of Pedro H. Moreira"
+        width="150"
+        height="150">
+
       <h1>Pedro H. Moreira</h1>
+
       <p class="subtitle">
         Dentist &amp; PhD Candidate in Restorative Dentistry
       </p>
@@ -213,6 +253,7 @@
         Switzerland, supported by the CAPES International
         Sandwich Doctoral Program (PDSE).
       </p>
+
       <p>
         My research focuses on dental adhesion, dental materials
         and biomaterials. I investigate strategies to improve
@@ -227,57 +268,86 @@
       Full name: Pedro Henrique de Aguiar Moreira
     </p>
 
-    <div class="profiles" aria-label="Academic and professional profiles">
-      <a href="mailto:opedrohenrique@yahoo.com" title="Email">
-        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+    <div class="profiles"
+         aria-label="Academic and professional profiles">
+
+      <a href="mailto:opedrohenrique@yahoo.com"
+         title="Email">
+        <i class="fa-regular fa-envelope"
+           aria-hidden="true"></i>
         <span>Email</span>
       </a>
 
       <a href="https://orcid.org/0000-0002-6228-2467"
-         target="_blank" rel="noopener noreferrer" title="ORCID">
-        <i class="fa-brands fa-orcid" aria-hidden="true"></i>
+         target="_blank"
+         rel="noopener noreferrer"
+         title="ORCID">
+        <i class="fa-brands fa-orcid"
+           aria-hidden="true"></i>
         <span>ORCID</span>
       </a>
 
       <a href="https://scholar.google.com/citations?user=5IWLJP4AAAAJ&amp;hl=en"
-         target="_blank" rel="noopener noreferrer" title="Google Scholar">
-        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+         target="_blank"
+         rel="noopener noreferrer"
+         title="Google Scholar">
+        <i class="fa-solid fa-graduation-cap"
+           aria-hidden="true"></i>
         <span>Scholar</span>
       </a>
 
       <a href="https://www.researchgate.net/profile/Pedro-H-Moreira"
-         target="_blank" rel="noopener noreferrer" title="ResearchGate">
-        <i class="fa-brands fa-researchgate" aria-hidden="true"></i>
+         target="_blank"
+         rel="noopener noreferrer"
+         title="ResearchGate">
+        <i class="fa-brands fa-researchgate"
+           aria-hidden="true"></i>
         <span>ResearchGate</span>
       </a>
 
       <a href="https://www.webofscience.com/wos/author/record/AGY-7686-2022"
-         target="_blank" rel="noopener noreferrer" title="Web of Science">
-        <i class="fa-solid fa-microscope" aria-hidden="true"></i>
+         target="_blank"
+         rel="noopener noreferrer"
+         title="Web of Science">
+        <i class="fa-solid fa-microscope"
+           aria-hidden="true"></i>
         <span>Web of Science</span>
       </a>
 
       <a href="https://www.linkedin.com/in/pedro-h-moreira-46919b263/"
-         target="_blank" rel="noopener noreferrer" title="LinkedIn">
-        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+         target="_blank"
+         rel="noopener noreferrer"
+         title="LinkedIn">
+        <i class="fa-brands fa-linkedin"
+           aria-hidden="true"></i>
         <span>LinkedIn</span>
       </a>
 
       <a href="https://busca-cv-lattes.cnpq.br/curriculo/3339300169607110"
-         target="_blank" rel="noopener noreferrer" title="Lattes CV">
-        <i class="fa-solid fa-address-card" aria-hidden="true"></i>
+         target="_blank"
+         rel="noopener noreferrer"
+         title="Lattes CV">
+        <i class="fa-solid fa-address-card"
+           aria-hidden="true"></i>
         <span>Lattes</span>
       </a>
 
       <a href="https://github.com/eupedromoreira"
-         target="_blank" rel="noopener noreferrer" title="GitHub">
-        <i class="fa-brands fa-github" aria-hidden="true"></i>
+         target="_blank"
+         rel="noopener noreferrer"
+         title="GitHub">
+        <i class="fa-brands fa-github"
+           aria-hidden="true"></i>
         <span>GitHub</span>
       </a>
 
-      <a href="Pedro_Moreira_CV.pdf" download title="Download CV">
-        <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
-        <span>Download CV</span>
+      <a href="Pedro_Moreira_CV.pdf"
+         target="_blank"
+         rel="noopener noreferrer"
+         title="View CV">
+        <i class="fa-regular fa-file-pdf"
+           aria-hidden="true"></i>
+        <span>View CV</span>
       </a>
     </div>
 
@@ -286,26 +356,31 @@
     <nav aria-label="Main navigation">
       <a href="#publications">Publications</a>
       <a href="#research">Research</a>
-      <a href="Pedro_Moreira_CV.pdf" download>Download CV</a>
+      <a href="#cv">CV</a>
       <a href="#contact">Contact</a>
     </nav>
 
     <section id="publications">
       <h2>Publications</h2>
+
       <p>
         Explore my publications and citation records on
         <a href="https://scholar.google.com/citations?user=5IWLJP4AAAAJ&amp;hl=en"
-           target="_blank" rel="noopener noreferrer">Google Scholar</a>,
+           target="_blank"
+           rel="noopener noreferrer">Google Scholar</a>,
         <a href="https://orcid.org/0000-0002-6228-2467"
-           target="_blank" rel="noopener noreferrer">ORCID</a>
+           target="_blank"
+           rel="noopener noreferrer">ORCID</a>
         and
         <a href="https://www.webofscience.com/wos/author/record/AGY-7686-2022"
-           target="_blank" rel="noopener noreferrer">Web of Science</a>.
+           target="_blank"
+           rel="noopener noreferrer">Web of Science</a>.
       </p>
     </section>
 
     <section id="research">
       <h2>Research interests</h2>
+
       <div class="tags">
         <span>Dental adhesion</span>
         <span>Dental materials</span>
@@ -318,13 +393,44 @@
       </div>
     </section>
 
+    <section id="cv">
+      <h2>Curriculum vitae</h2>
+
+      <p>
+        View my CV online or download a PDF copy.
+      </p>
+
+      <div class="cv-buttons">
+        <a class="button"
+           href="Pedro_Moreira_CV.pdf"
+           target="_blank"
+           rel="noopener noreferrer">
+          <i class="fa-regular fa-eye"
+             aria-hidden="true"></i>
+          View CV
+        </a>
+
+        <a class="button"
+           href="Pedro_Moreira_CV.pdf"
+           download="Pedro_Moreira_CV.pdf">
+          <i class="fa-solid fa-download"
+             aria-hidden="true"></i>
+          Download CV
+        </a>
+      </div>
+    </section>
+
     <section id="contact">
       <h2>Contact</h2>
+
       <p>
         For research collaborations and academic inquiries:
       </p>
-      <a class="button" href="mailto:opedrohenrique@yahoo.com">
-        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+
+      <a class="button"
+         href="mailto:opedrohenrique@yahoo.com">
+        <i class="fa-regular fa-envelope"
+           aria-hidden="true"></i>
         opedrohenrique@yahoo.com
       </a>
     </section>
