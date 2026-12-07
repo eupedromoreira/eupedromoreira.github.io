@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pedro Henrique de Aguiar Moreira — dentist and researcher in restorative dentistry, dental materials and biomaterials.">
+  <title>Pedro Henrique Moreira | Restorative Dentistry</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #1c1c1c;
+      --text: #eeeeee;
+      --muted: #aaaaaa;
+      --accent: #42b5cf;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.8;
+    }
+
+    main {
+      max-width: 850px;
+      margin: auto;
+      padding: 56px 24px;
+    }
+
+    header { text-align: center; }
+
+    .avatar {
+      width: 140px;
+      height: 140px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 24px;
+      border: 2px solid var(--accent);
+      border-radius: 50%;
+      background: #203038;
+      color: var(--accent);
+      font-size: 44px;
+      font-weight: bold;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(26px, 5vw, 36px);
+      line-height: 1.3;
+    }
+
+    .subtitle {
+      margin: 12px 0 0;
+      color: var(--accent);
+      font-size: 18px;
+    }
+
+    .divider {
+      width: 60px;
+      height: 2px;
+      margin: 32px auto;
+      background: var(--accent);
+    }
+
+    .bio { font-size: 18px; }
+
+    .affiliations {
+      color: var(--muted);
+      text-align: center;
+      font-size: 14px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 32px 0 48px;
+    }
+
+    nav a {
+      padding: 8px 22px;
+      border: 1px solid var(--accent);
+      border-radius: 28px;
+      text-decoration: none;
+      color: var(--text);
+      transition: background .2s, color .2s;
+    }
+
+    nav a:hover {
+      background: var(--accent);
+      color: var(--background);
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 5px;
+    }
+
+    section {
+      padding: 20px 0;
+      border-top: 1px solid #383838;
+      scroll-margin-top: 24px;
+    }
+
+    h2 {
+      color: var(--accent);
+      font-size: 23px;
+    }
+
+    section a { color: var(--accent); }
+
+    footer {
+      margin-top: 40px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 520px) {
+      main { padding-top: 36px; }
+      .bio { font-size: 16px; }
+      nav a { padding: 8px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="avatar" aria-hidden="true">PH</div>
+      <h1>Pedro Henrique de Aguiar Moreira</h1>
+      <p class="subtitle">
+        Dentist &amp; PhD Candidate in Restorative Dentistry
+      </p>
+    </header>
+
+    <div class="divider"></div>
+
+    <div class="bio">
+      <p>
+        I am a PhD candidate in Restorative Dentistry at
+        Ponta Grossa State University (UEPG), Brazil, and a visiting
+        doctoral researcher at the University of Bern, Switzerland,
+        supported by the CAPES International Sandwich Doctoral
+        Program (PDSE).
+      </p>
+      <p>
+        My research focuses on dental adhesion, dental materials
+        and biomaterials, with particular interests in adhesive
+        interfaces, universal adhesives, and bonding to
+        caries-affected and eroded dental tissues.
+      </p>
+    </div>
+
+    <p class="affiliations">
+      Ponta Grossa State University · University of Bern
+    </p>
+
+    <div class="divider"></div>
+
+    <nav aria-label="Main navigation">
+      <a href="#research">Research</a>
+      <a href="#background">Background</a>
+      <a href="https://github.com/eupedromoreira">GitHub</a>
+    </nav>
+
+    <section id="research">
+      <h2>Research interests</h2>
+      <p>
+        Dental adhesion · Dental materials · Biomaterials ·
+        Restorative dentistry
+      </p>
+      <p>
+        My research explores strategies to improve the durability
+        of resin–tooth bonding, including silver diamine fluoride,
+        collagen cross-linking agents and adhesive protocols.
+      </p>
+    </section>
+
+    <section id="background">
+      <h2>Academic background</h2>
+      <p>
+        <strong>PhD candidate in Restorative Dentistry</strong><br>
+        Ponta Grossa State University, Brazil
+      </p>
+      <p>
+        <strong>Visiting doctoral researcher</strong><br>
+        University of Bern, Switzerland
+      </p>
+      <p>
+        <strong>MSc in Integrated Dentistry</strong><br>
+        CEUMA University, Brazil
+      </p>
+      <p>
+        <strong>Degree in Dentistry</strong><br>
+        CEUMA University, Brazil
+      </p>
+    </section>
+
+    <footer>
+      Pedro Henrique de Aguiar Moreira
+    </footer>
+  </main>
+</body>
+</html>
